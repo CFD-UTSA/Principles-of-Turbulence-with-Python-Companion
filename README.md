@@ -1,15 +1,14 @@
-# Principles-of-Turbulence-with-Python-Companion
+# Principles of Turbulence: An Introduction with Python Companion Computations
 Textbook
 
-Principles of Turbulence: An Introduction with Python Computations
+Principles of Turbulence: An Introduction with Python Companion Computations
 
 Author: Kiran Bhaganagar
 University of Texas at San Antonio (UTSA)
 
 This repository contains the companion Python and Jupyter notebooks for the textbook:
 
-Principles of Turbulence: An Introduction with Python Computations
-
+Principles of Turbulence: An Introduction with Python Companion Computations
 The notebooks are intended to reinforce concepts presented in the text through computation, visualization, and numerical experiments. Readers can reproduce figures, spectra, correlations, transport budgets, and scaling laws discussed throughout the book.
 
 Philosophy
@@ -78,8 +77,8 @@ Citation
 
 If you use these notebooks in research or teaching, please cite:
 
-Bhaganagar, K. Principles of Turbulence: An Introduction with Python Computations.
-
+Bhaganagar, K.
+Principles of Turbulence: An Introduction with Python Companion Computations
 License
 
 These materials are provided for educational and research purposes.
